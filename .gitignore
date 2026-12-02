@@ -43,3 +43,6 @@ tfplan.binary
 
 # Local preview screenshots (scratch)
 .render/
+
+# Local project report (not for publishing)
+report/
